@@ -1,0 +1,16 @@
+[
+  { "name": "朱紅",   "hex": "#E74C3C" },
+  { "name": "橘色",   "hex": "#E67E22" },
+  { "name": "金黃",   "hex": "#F1C40F" },
+  { "name": "翠綠",   "hex": "#2ECC71" },
+  { "name": "薄荷綠", "hex": "#98FF98" },
+  { "name": "湖水藍", "hex": "#40E0D0" },
+  { "name": "天藍",   "hex": "#3498DB" },
+  { "name": "靛青",   "hex": "#4B0082" },
+  { "name": "紫色",   "hex": "#9B59B6" },
+  { "name": "粉紅",   "hex": "#FF69B4" },
+  { "name": "咖啡",   "hex": "#8B5A2B" },
+  { "name": "銀灰",   "hex": "#BDC3C7" },
+  { "name": "純白",   "hex": "#FFFFFF" },
+  { "name": "墨黑",   "hex": "#2C2F33" }
+]

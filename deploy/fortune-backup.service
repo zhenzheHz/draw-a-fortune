@@ -1,0 +1,38 @@
+# /etc/systemd/system/fortune-backup.service
+# 由 fortune-backup.timer 每天觸發一次，備份到 /var/lib/fortune-bot/backups。
+[Unit]
+Description=備份運勢 bot 的 SQLite 資料庫
+
+[Service]
+Type=oneshot
+User=fortune
+Group=fortune
+WorkingDirectory=/opt/draw-a-fortune
+ExecStart=/opt/draw-a-fortune/.venv/bin/python scripts/backup_db.py --out /var/lib/fortune-bot/backups --keep 14
+
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=DB_PATH=/var/lib/fortune-bot/fortune.db
+StateDirectory=fortune-bot
+StateDirectoryMode=0700
+UMask=0077
+
+# 加固：備份不需要網路
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+PrivateNetwork=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+SystemCallArchitectures=native

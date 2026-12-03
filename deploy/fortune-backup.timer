@@ -1,0 +1,19 @@
+# /etc/systemd/system/fortune-backup.timer
+#   sudo cp deploy/fortune-backup.service deploy/fortune-backup.timer /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now fortune-backup.timer
+#   systemctl list-timers fortune-backup.timer
+#
+# 不想用 systemd timer 的話，也可以用 crontab：
+#   0 4 * * * cd /opt/draw-a-fortune && DB_PATH=/var/lib/fortune-bot/fortune.db .venv/bin/python scripts/backup_db.py --out /var/lib/fortune-bot/backups --keep 14
+[Unit]
+Description=每天備份運勢 bot 資料庫
+
+[Timer]
+# 台北時間每天 04:00（systemd 235+ 支援在 OnCalendar 指定時區）
+OnCalendar=*-*-* 04:00:00 Asia/Taipei
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

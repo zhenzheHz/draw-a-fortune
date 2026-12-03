@@ -1,0 +1,9 @@
+[
+  { "name": "大吉", "weight": 8,  "score": 7, "color": "#F1C40F" },
+  { "name": "中吉", "weight": 12, "score": 6, "color": "#E67E22" },
+  { "name": "小吉", "weight": 18, "score": 5, "color": "#2ECC71" },
+  { "name": "吉",   "weight": 22, "score": 4, "color": "#1ABC9C" },
+  { "name": "末吉", "weight": 18, "score": 3, "color": "#3498DB" },
+  { "name": "凶",   "weight": 14, "score": 2, "color": "#7F8C8D" },
+  { "name": "大凶", "weight": 8,  "score": 1, "color": "#2C2F33" }
+]

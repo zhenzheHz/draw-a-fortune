@@ -1,0 +1,18 @@
+{
+  "draw": {
+    "good_min": 2,
+    "good_max": 3,
+    "bad_min": 2,
+    "bad_max": 3,
+    "lucky_number_min": 1,
+    "lucky_number_max": 99
+  },
+  "blessing": {
+    "daily_limit": 3,
+    "bonus_per_blessing": 1
+  },
+  "leaderboard": {
+    "size": 10,
+    "week_min_days": 3
+  }
+}

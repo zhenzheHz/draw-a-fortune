@@ -1,0 +1,53 @@
+# /etc/systemd/system/fortune-bot.service
+#
+# 程式碼放在 /opt/draw-a-fortune，由 root 擁有、bot 只能讀；
+# 資料庫放 /var/lib/fortune-bot，log 放 /var/log/fortune-bot，只有這兩處可寫。
+# 安裝步驟見 README 的「部署」。
+
+[Unit]
+Description=Discord 每日運勢 bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=fortune
+Group=fortune
+WorkingDirectory=/opt/draw-a-fortune
+ExecStart=/opt/draw-a-fortune/.venv/bin/python bot.py
+Restart=on-failure
+RestartSec=10
+
+# 這裡的設定優先於 .env（python-dotenv 不會覆蓋已存在的環境變數）
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=DB_PATH=/var/lib/fortune-bot/fortune.db
+Environment=LOG_DIR=/var/log/fortune-bot
+StateDirectory=fortune-bot
+StateDirectoryMode=0700
+LogsDirectory=fortune-bot
+LogsDirectoryMode=0700
+UMask=0077
+
+# 加固：bot 只需要連網路、讀程式碼、寫自己的資料夾
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

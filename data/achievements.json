@@ -1,0 +1,289 @@
+{
+  "first_draw": {
+    "icon": "🎋",
+    "name": "初來乍到",
+    "description": "第一次抽籤",
+    "type": "draw_total",
+    "threshold": 1
+  },
+  "draw_100": {
+    "icon": "📜",
+    "name": "籤筒常客",
+    "description": "累計抽籤 100 次",
+    "type": "draw_total",
+    "threshold": 100
+  },
+  "streak_7": {
+    "icon": "📅",
+    "name": "七日之約",
+    "description": "連續簽到 7 天",
+    "type": "streak",
+    "threshold": 7
+  },
+  "streak_30": {
+    "icon": "🗓️",
+    "name": "風雨無阻",
+    "description": "連續簽到 30 天",
+    "type": "streak",
+    "threshold": 30
+  },
+  "first_daikyo": {
+    "icon": "💀",
+    "name": "觸底反彈",
+    "description": "第一次抽到大凶",
+    "type": "level_count",
+    "level": "大凶",
+    "threshold": 1
+  },
+  "first_daikichi": {
+    "icon": "🌟",
+    "name": "鴻運當頭",
+    "description": "第一次抽到大吉",
+    "type": "level_count",
+    "level": "大吉",
+    "threshold": 1
+  },
+  "daikichi_x3": {
+    "icon": "👑",
+    "name": "天選之人",
+    "description": "連續 3 天抽到大吉",
+    "type": "level_consecutive",
+    "level": "大吉",
+    "threshold": 3,
+    "rare": true
+  },
+  "daikyo_x3": {
+    "icon": "🌧️",
+    "name": "非洲酋長",
+    "description": "連續 3 天抽到大凶",
+    "type": "level_consecutive",
+    "level": "大凶",
+    "threshold": 3,
+    "rare": true
+  },
+  "blesser_10": {
+    "icon": "🙏",
+    "name": "樂善好施",
+    "description": "累計替別人祈福 10 次",
+    "type": "bless_given",
+    "threshold": 10
+  },
+  "blessed_10": {
+    "icon": "💖",
+    "name": "眾望所歸",
+    "description": "累計收到 10 次祈福",
+    "type": "bless_received",
+    "threshold": 10
+  },
+  "streak_100": {
+    "icon": "💯",
+    "name": "百日刷題",
+    "description": "連續簽到 100 天",
+    "type": "streak",
+    "threshold": 100,
+    "rare": true
+  },
+  "draw_365": {
+    "icon": "🗻",
+    "name": "全年無休",
+    "description": "連續簽到 365 天",
+    "type": "streak",
+    "threshold": 365,
+    "rare": true
+  },
+  "cf_good_3": {
+    "icon": "📈",
+    "name": "上分之路",
+    "description": "在「宜」抽到「打 Codeforces」3 次",
+    "type": "good_count",
+    "activity": "打 Codeforces",
+    "threshold": 3
+  },
+  "atcoder_good_3": {
+    "icon": "🦎",
+    "name": "變色龍",
+    "description": "在「宜」抽到「打 AtCoder」3 次",
+    "type": "good_count",
+    "activity": "打 AtCoder",
+    "threshold": 3
+  },
+  "duipai_good_3": {
+    "icon": "🔍",
+    "name": "對拍大師",
+    "description": "在「宜」抽到「對拍」3 次",
+    "type": "good_count",
+    "activity": "對拍",
+    "threshold": 3
+  },
+  "segtree_good_3": {
+    "icon": "🌲",
+    "name": "線段樹中毒",
+    "description": "在「宜」抽到「手刻線段樹」3 次",
+    "type": "good_count",
+    "activity": "手刻線段樹",
+    "threshold": 3
+  },
+  "dp_good_3": {
+    "icon": "🧮",
+    "name": "高斯轉世",
+    "description": "在「宜」抽到「寫 DP」3 次",
+    "type": "good_count",
+    "activity": "寫 DP",
+    "threshold": 3
+  },
+  "buzzer_good": {
+    "icon": "⏱️",
+    "name": "壓哨絕殺",
+    "description": "第一次在「宜」抽到「最後五分鐘交題」",
+    "type": "good_count",
+    "activity": "最後五分鐘交題",
+    "threshold": 1
+  },
+  "hack_good": {
+    "icon": "🗡️",
+    "name": "一刀一個",
+    "description": "第一次在「宜」抽到「Hack 別人」",
+    "type": "good_count",
+    "activity": "Hack 別人",
+    "threshold": 1
+  },
+  "cf_bad": {
+    "icon": "😴",
+    "name": "該去睡覺了",
+    "description": "第一次在「忌」抽到「打 Codeforces」",
+    "type": "bad_count",
+    "activity": "打 Codeforces",
+    "threshold": 1
+  },
+  "longlong_bad": {
+    "icon": "💥",
+    "name": "十年 OI 一場空",
+    "description": "第一次在「忌」抽到「開 long long」",
+    "type": "bad_count",
+    "activity": "開 long long",
+    "threshold": 1
+  },
+  "read_bad": {
+    "icon": "📖",
+    "name": "題目不是這樣說的",
+    "description": "第一次在「忌」抽到「讀題」",
+    "type": "bad_count",
+    "activity": "讀題",
+    "threshold": 1
+  },
+  "include_segtree_good": {
+    "icon": "🌳",
+    "name": "我們是如何走到這地步的",
+    "description": "第一次在「宜」抽到「#include <seg_tree>」",
+    "type": "good_count",
+    "activity": "#include <seg_tree>",
+    "threshold": 1
+  },
+  "level_all": {
+    "icon": "🎲",
+    "name": "嚐遍百味",
+    "description": "七種運勢全部抽過一次",
+    "type": "level_all"
+  },
+  "lucky_87": {
+    "icon": "🎯",
+    "name": "87 分，不能再高了",
+    "description": "幸運數字抽到 87",
+    "type": "lucky_number",
+    "number": 87,
+    "rare": true
+  },
+  "lucky_42": {
+    "icon": "🌌",
+    "name": "宇宙的答案",
+    "description": "幸運數字抽到 42",
+    "type": "lucky_number",
+    "number": 42,
+    "rare": true
+  },
+  "daikichi_10": {
+    "icon": "🍀",
+    "name": "歐皇",
+    "description": "累計抽到 10 次大吉",
+    "type": "level_count",
+    "level": "大吉",
+    "threshold": 10,
+    "rare": true
+  },
+  "daikyo_10": {
+    "icon": "☠️",
+    "name": "大凶收藏家",
+    "description": "累計抽到 10 次大凶",
+    "type": "level_count",
+    "level": "大凶",
+    "threshold": 10,
+    "rare": true
+  },
+  "up_then_down": {
+    "icon": "🎢",
+    "name": "樂極生悲",
+    "description": "昨天大吉，今天大凶",
+    "type": "level_sequence",
+    "levels": [
+      "大吉",
+      "大凶"
+    ],
+    "rare": true
+  },
+  "down_then_up": {
+    "icon": "🌈",
+    "name": "絕地大反攻",
+    "description": "昨天大凶，今天大吉",
+    "type": "level_sequence",
+    "levels": [
+      "大凶",
+      "大吉"
+    ],
+    "rare": true
+  },
+  "combo_cf": {
+    "icon": "🚀",
+    "name": "Rating 起飛",
+    "description": "抽到大吉，而且宜「打 Codeforces」",
+    "type": "combo",
+    "level": "大吉",
+    "good": "打 Codeforces",
+    "rare": true
+  },
+  "combo_segtree": {
+    "icon": "🎄",
+    "name": "線段樹之神",
+    "description": "抽到大吉，而且宜「#include <seg_tree>」",
+    "type": "combo",
+    "level": "大吉",
+    "good": "#include <seg_tree>",
+    "rare": true
+  },
+  "combo_friday": {
+    "icon": "🛡️",
+    "name": "週五部署戰神",
+    "description": "抽到大吉，而且宜「週五部署」",
+    "type": "combo",
+    "level": "大吉",
+    "good": "週五部署",
+    "rare": true
+  },
+  "combo_interview": {
+    "icon": "🚚",
+    "name": "命中注定",
+    "description": "抽到大凶，而且忌「去交大面試」",
+    "type": "combo",
+    "level": "大凶",
+    "bad": "去交大面試",
+    "rare": true
+  },
+  "combo_bug": {
+    "icon": "🐛",
+    "name": "寫 bug 不修 bug",
+    "description": "同一天宜「寫程式」、忌「修 bug」",
+    "type": "combo",
+    "good": "寫程式",
+    "bad": "修 bug",
+    "rare": true
+  }
+}
